@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            /* width: 100%; */
+            /* display: flex; */
+            /* align-items: center; */
+            /* justify-content: center; */
+            /* flex-direction: column; */
+            min-height: 100vh;
+
+
+        }
+
+        header {
+            background: #FF0202;
+        }
+
+        header h1 {
+            font-size: 1.2rem;
+            color: #fff;
+            font-family: sans-serif;
+            padding: 1rem;
+        }
+
+        section {
+            width: 400px;
+            /* width: auto; */
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 5rem;
+            margin-bottom: 10rem;
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-left: 20rem;
+
+        }
+
+        form {
+
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            /* background-color: #FF0202; */
+        }
+
+
+        input[type="email"],
+        input[type="password"],
+        input[type="checkbox"] {
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* input[type="checkbox"]{
+            width: 20px;
+            background-color: #007AFF;
+        } */
+
+        label{
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #007AFF;
+            color: #fff;
+            border: none;
+            padding: 0.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+
+        }
+
+        
+
+
+        footer {
+            text-align: center;
+            background-color: #007AFF;
+            padding: 1rem;
+            color: #fff;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mpuza</h1>
+    </header>
+    <section>
+        <img src="images/image1.png" alt="Logo Image">
+
+        <h2>Connect us Professionally </h2>
+
+        <form action="">
+
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+
+            <div>
+                <input type="checkbox" id="check" checked>
+
+                <label for="check">Remember Me</label>
+            </div>
+            <button type="submit">Sign In</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Kigali, Rwanda</p>
+    </footer>
+
+</body>
+
+</html>
